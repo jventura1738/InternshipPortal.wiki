@@ -3,11 +3,11 @@ REQUIRED:
 - create and fill .env in `./ (root)` and in `./src/`
 
 FLASK SERVER:
-`pip install -r requirements.txt`
-`flask db init && flask db migrate && flask db upgrade`
-`flask seed run`
-`flask run`
+- `pip install -r requirements.txt`
+- `flask db init && flask db migrate && flask db upgrade`
+- `flask seed run`
+- `flask run`
 
 FRONT-END:
-`npm i`
-`npm run dev`
+- `npm i`
+- `npm run dev`
