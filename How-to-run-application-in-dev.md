@@ -1,6 +1,6 @@
 REQUIRED:
 - postgreSQL
-- create and fill .env in `./ (root)` and in `./src/`
+- create and fill .env in `./` (root) and in `./src/`.  See *.env.example
 
 FLASK SERVER:
 - `pip install -r requirements.txt`
